@@ -1,0 +1,169 @@
+/* ページ全体の基本設定 */
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background-color: #f7f7f5;
+  color: #2b2b2b;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* サンプル制作である旨の注意書き */
+.sample-notice {
+  background-color: #fff3cd;
+  color: #664d03;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.85rem;
+}
+
+/* ヒーローセクション */
+.hero {
+  background: linear-gradient(135deg, #0f2942, #1c3d5a);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.eyebrow {
+  color: #c9a227;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.hero-sub {
+  color: #d7dee6;
+  max-width: 500px;
+  margin: 0 auto 28px;
+}
+
+/* CTAボタン */
+.cta-button {
+  display: inline-block;
+  background-color: #c9a227;
+  color: #0f2942;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* 本文共通 */
+main section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 1.5rem;
+  color: #0f2942;
+  margin-bottom: 30px;
+}
+
+/* 課題提起セクション */
+.problems ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.problems li {
+  background-color: #fff;
+  border-left: 4px solid #c9a227;
+  padding: 16px 20px;
+  text-align: left;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* カードをGridで並べる */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #0f2942;
+  margin-top: 0;
+}
+
+.voices-note {
+  color: #999;
+  font-size: 0.85rem;
+  margin-top: -20px;
+  margin-bottom: 30px;
+}
+
+.voice-name {
+  color: #999;
+  font-size: 0.85rem;
+  text-align: right;
+  margin-bottom: 0;
+}
+
+/* CTAセクション */
+.cta-section {
+  background-color: #0f2942;
+  color: #fff;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+.cta-section h2 {
+  color: #fff;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.sample-notice-footer {
+  color: #b8860b;
+  font-weight: bold;
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+  .hero {
+    padding: 50px 16px;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  main section {
+    padding: 40px 16px;
+  }
+}
