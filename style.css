@@ -20,8 +20,31 @@ body {
 .hero {
   background: linear-gradient(135deg, #0f2942, #1c3d5a);
   color: #fff;
-  text-align: center;
   padding: 70px 20px;
+}
+
+.hero-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  text-align: left;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  display: block;
 }
 
 .eyebrow {
@@ -40,7 +63,26 @@ body {
 .hero-sub {
   color: #d7dee6;
   max-width: 500px;
-  margin: 0 auto 28px;
+  margin: 0 0 28px;
+}
+
+/* 画像ブレイクセクション */
+.image-break {
+  max-width: 700px;
+}
+
+.image-break img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+
+.image-caption {
+  color: #999;
+  font-size: 0.9rem;
+  margin-top: 14px;
+  margin-bottom: 0;
 }
 
 /* CTAボタン */
@@ -157,6 +199,15 @@ footer {
 @media (max-width: 600px) {
   .hero {
     padding: 50px 16px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-sub {
+    margin: 0 auto 28px;
   }
 
   .hero h1 {
